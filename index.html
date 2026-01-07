@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A/C Servicing & Repairing | تصليح المكيفات</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f4f6f8;
+        }
+        header{
+            background:linear-gradient(90deg,#c62828,#8e0000);
+            color:#fff;
+            padding:25px;
+            text-align:center;
+            animation:slideDown 1s ease;
+        }
+        nav{
+            background:#222;
+            padding:10px;
+            text-align:center;
+        }
+        nav a{
+            color:#fff;
+            margin:0 15px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+        nav a:hover{color:#ffcccb;}
+
+        .hero{
+            background:#fff;
+            padding:40px 20px;
+            text-align:center;
+            animation:fadeIn 2s ease;
+        }
+        .hero h1{color:#c62828;}
+        .hero h2{color:#333; font-weight:normal;}
+
+        .services{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+            padding:40px;
+        }
+        .service-box{
+            background:#fff;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.1);
+            text-align:center;
+            transition:transform 0.3s, box-shadow 0.3s;
+            animation:zoomIn 1.2s ease;
+        }
+        .service-box:hover{
+            transform:translateY(-10px);
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+        }
+        .service-box h3{color:#c62828;}
+        .service-box h4{color:#555; font-weight:normal;}
+
+        .contact{
+            background:#2e7d32;
+            color:#fff;
+            padding:40px 20px;
+            text-align:center;
+            animation:fadeIn 2s ease;
+        }
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            padding:12px 25px;
+            background:#fff;
+            color:#2e7d32;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:transform 0.3s;
+        }
+        .btn:hover{transform:scale(1.1);}
+
+        footer{
+            background:#000;
+            color:#fff;
+            text-align:center;
+            padding:12px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn{
+            from{opacity:0;} to{opacity:1;}
+        }
+        @keyframes slideDown{
+            from{transform:translateY(-50px); opacity:0;}
+            to{transform:translateY(0); opacity:1;}
+        }
+        @keyframes zoomIn{
+            from{transform:scale(0.8); opacity:0;}
+            to{transform:scale(1); opacity:1;}
+        }
+
+        /* Arabic Support */
+        .arabic{
+            direction:rtl;
+            font-family:'Tahoma', Arial;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>A/C Servicing & Repairing</h1>
+    <h2>تصليح وصيانة المكيفات</h2>
+    <p>Professional Home Appliance Services | خدمات منزلية احترافية</p>
+</header>
+
+<nav>
+    <a href="#home">Home | الرئيسية</a>
+    <a href="#services">Services | الخدمات</a>
+    <a href="#contact">Contact | تواصل معنا</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>Fast & Reliable Services</h1>
+    <h2>خدمة سريعة وموثوقة</h2>
+</section>
+
+<section class="services" id="services">
+    <div class="service-box">
+        <h3>Air Conditioner</h3>
+        <h4>المكيفات</h4>
+        <p>Split, Window & Central A/C</p>
+    </div>
+    <div class="service-box">
+        <h3>Refrigerator</h3>
+        <h4>الثلاجات</h4>
+        <p>Repair & Gas Filling</p>
+    </div>
+    <div class="service-box">
+        <h3>Washing Machine</h3>
+        <h4>الغسالات</h4>
+        <p>Automatic & Semi Automatic</p>
+    </div>
+    <div class="service-box">
+        <h3>Gas Cooker</h3>
+        <h4>أفران الغاز</h4>
+        <p>Installation & Maintenance</p>
+    </div>
+    <div class="service-box">
+        <h3>Electrical Work</h3>
+        <h4>أعمال كهربائية</h4>
+        <p>Lights, wiring & fittings</p>
+    </div>
+    <div class="service-box">
+        <h3>Painting & Doors</h3>
+        <h4>دهانات وأبواب</h4>
+        <p>Home & Office Work</p>
+    </div>
+</section>
+
+<section class="contact arabic" id="contact">
+    <h2>Contact Us | تواصل معنا</h2>
+    <p>📞 055-6743751</p>
+    <p>📞 056-6725627</p>
+    <a class="btn" href="https://wa.me/" target="_blank">WhatsApp | واتساب</a>
+</section>
+
+<footer>
+    <p>© 2026 Shamshair A/C Services | جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
